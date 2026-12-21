@@ -1,0 +1,14 @@
+CHEAPCARPARTS SA - SIMPLE PHONE APK BUILD
+
+1. Download and extract this ZIP on your phone.
+2. Go to https://github.com and sign up/sign in.
+3. Create a repository named CheapCarPartsSA.
+4. Upload the extracted project contents. pubspec.yaml and lib/ must be at repository root.
+5. Open repository > Actions.
+6. Select 'Build CheapCarParts SA APK' then tap Run workflow.
+7. Wait for a green successful build.
+8. Open the run and download the CheapCarParts-SA-APK artifact.
+9. Extract that downloaded artifact ZIP and tap app-release.apk.
+10. If Android asks, allow your file manager/browser to install unknown apps, then install.
+
+This is a UI prototype. It does not yet have real login, cloud file upload/download, secure paid access, seller payouts, PayFast checkout or admin moderation. These must be added before selling files. Only upload documents you own or have permission to resell.
